@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-030234-33D6-HowroydEscapingRookMaximum",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "1c9e6008dbd2910bc824a98b8475e4e3cc13c6c5d1dde2eef4f54bef439a5795",
+      "source": {
+        "revision": "ef5e1e178892c42f7b2ac35c281755185c711751",
+        "path": "README.md",
+        "sha256": "f863a92d0b135ea608c159fe81096a236dbe86c0bcf1567b630c0d82a8cf5fec",
+        "authors": [
+          "Andrew Howroyd"
+        ],
+        "locator": "OEIS A335445, revision 70, lines 3 to 4 and 18, conjecture that the three bounds are sharp",
+        "prior_credit": "Andrew Howroyd proposed equality in OEIS A335445, revision 66, on November 29, 2026. Nicholas Tran introduced the rook sequence in 2020."
+      },
+      "reading": {
+        "en": {
+          "statement": "Place at most one rook per square of an $n\\times n$ board. Test each rook separately, keeping every other rook fixed. It must be able to reach a boundary square by steps to empty squares sharing a side. Turns are allowed. A rook already on the boundary can leave at once. Write $a(n)$ for the largest possible number of rooks.\n\nFor $k=\\lfloor n/3\\rfloor$ put\n$$B(n)=\\begin{cases}2k(3k+1)&n=3k,\\\\6k^2+6k+1&n=3k+1,\\\\(2k+1)(3k+4)&n=3k+2.\\end{cases}$$\nIs $a(n)=B(n)$ for every positive integer $n$?",
+          "title": "Howroyd’s conjecture on the maximum number of rooks with escape paths",
+          "value": "This asks for sharpness in every residue class. It requires ruling out all denser legal boards."
+        },
+        "zh": {
+          "statement": "在 $n\\times n$ 棋盘上，每格至多放一个车。逐个检查每个车，检查时其余车都不动。被检查的车必须能每步走到一个共边的空格，经过若干步到达边界。途中允许转弯，原本就在边界上的车可以直接离开。记可放置的车数的最大值为 $a(n)$。\n\n取 $k=\\lfloor n/3\\rfloor$，令\n$$B(n)=\\begin{cases}2k(3k+1)&n=3k,\\\\6k^2+6k+1&n=3k+1,\\\\(2k+1)(3k+4)&n=3k+2.\\end{cases}$$\n是否对每个正整数 $n$ 都有 $a(n)=B(n)$？",
+          "title": "Howroyd 关于能单独离开棋盘的车的最大数量猜想",
+          "value": "猜想要求在三种余数情形下都达到最大值，必须排除能容纳更多车的合格摆法。"
+        }
+      }
+    }
+  }
 }
