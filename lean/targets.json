@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "1c9e6008dbd2910bc824a98b8475e4e3cc13c6c5d1dde2eef4f54bef439a5795",
-      "source": {
-        "revision": "ef5e1e178892c42f7b2ac35c281755185c711751",
-        "path": "README.md",
-        "sha256": "f863a92d0b135ea608c159fe81096a236dbe86c0bcf1567b630c0d82a8cf5fec",
-        "authors": [
-          "Andrew Howroyd"
-        ],
-        "locator": "OEIS A335445, revision 70, lines 3 to 4 and 18, conjecture that the three bounds are sharp",
-        "prior_credit": "Andrew Howroyd proposed equality in OEIS A335445, revision 66, on November 29, 2026. Nicholas Tran introduced the rook sequence in 2020."
-      },
       "reading": {
         "en": {
           "statement": "Place at most one rook per square of an $n\\times n$ board. Test each rook separately, keeping every other rook fixed. It must be able to reach a boundary square by steps to empty squares sharing a side. Turns are allowed. A rook already on the boundary can leave at once. Write $a(n)$ for the largest possible number of rooks.\n\nFor $k=\\lfloor n/3\\rfloor$ put\n$$B(n)=\\begin{cases}2k(3k+1)&n=3k,\\\\6k^2+6k+1&n=3k+1,\\\\(2k+1)(3k+4)&n=3k+2.\\end{cases}$$\nIs $a(n)=B(n)$ for every positive integer $n$?",
@@ -35,7 +23,43 @@
           "title": "Howroyd 关于能单独离开棋盘的车的最大数量猜想",
           "value": "猜想要求在三种余数情形下都达到最大值，必须排除能容纳更多车的合格摆法。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The three cases start at sides three, one and two respectively. The first values in that order are eight, one and four.",
+        "correspondence": {
+          "conclusion": "The exact maximum equals the displayed expression in each residue class.",
+          "correspondence": "A finite set records occupied cells. Unit steps along rows and columns allow every rook path, including paths with turns. The reflexive transitive closure allows zero steps at the boundary. Every destination of a nonempty step is outside the occupied set. Any successful route can be shortened to avoid revisiting the start. The maximum includes an attaining board and comparison with every legal board. The three cases start at sides three, one and two respectively. The first values in that order are eight, one and four.",
+          "definitions": "The side length $n$ is a positive integer. Paths may share empty squares because rooks are tested one at a time. The occupied squares may be disconnected.",
+          "hypotheses": "Every positive integer side length, including one.",
+          "reviewer": "site-review-FyYqNRKRYXXMT9QG1mmY8d99hJD-eeC2RufpOYM3-SM",
+          "scope": "The three cases start at sides three, one and two respectively. The first values in that order are eight, one and four.",
+          "source_statement": "Place at most one rook per square of an $n\\times n$ board. Test each rook separately, keeping every other rook fixed. It must be able to reach a boundary square by steps to empty squares sharing a side. Turns are allowed. A rook already on the boundary can leave at once. Write $a(n)$ for the largest possible number of rooks.\n\nFor $k=\\lfloor n/3\\rfloor$ put\n$$B(n)=\\begin{cases}2k(3k+1)&n=3k,\\\\6k^2+6k+1&n=3k+1,\\\\(2k+1)(3k+4)&n=3k+2.\\end{cases}$$\nIs $a(n)=B(n)$ for every positive integer $n$?"
+        },
+        "dependencies": "Finite grids, finite sets, closure under paths, natural number arithmetic.",
+        "domains": "The side length $n$ is a positive integer. Paths may share empty squares because rooks are tested one at a time. The occupied squares may be disconnected.",
+        "evidence": {
+          "audit_sha256": "725d8c9be0b1d4c1df1941dd4d463968b61429a252a1d9b5adf5a37f4ab6dfd6",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c79e29fc49d865a918ebd075b6275c8d4ce198cea2401eedc392c239d93317f4"
+        },
+        "nonvacuity": "The empty board is legal and the set of placements is finite. At side one the single rook can exit immediately.",
+        "preparer": "site-publication-ef5e1e178892c42f7b2ac35c281755185c711751",
+        "reviewer": "site-review-FyYqNRKRYXXMT9QG1mmY8d99hJD-eeC2RufpOYM3-SM",
+        "source_sha256": "f863a92d0b135ea608c159fe81096a236dbe86c0bcf1567b630c0d82a8cf5fec",
+        "target_digest": "1c9e6008dbd2910bc824a98b8475e4e3cc13c6c5d1dde2eef4f54bef439a5795"
+      },
+      "source": {
+        "authors": [
+          "Andrew Howroyd"
+        ],
+        "locator": "OEIS A335445, revision 70, lines 3 to 4 and 18, conjecture that the three bounds are sharp",
+        "path": "README.md",
+        "prior_credit": "Andrew Howroyd proposed equality in OEIS A335445, revision 66, on November 29, 2026. Nicholas Tran introduced the rook sequence in 2020.",
+        "revision": "ef5e1e178892c42f7b2ac35c281755185c711751",
+        "sha256": "f863a92d0b135ea608c159fe81096a236dbe86c0bcf1567b630c0d82a8cf5fec"
+      },
+      "state": "ready",
+      "target_digest": "1c9e6008dbd2910bc824a98b8475e4e3cc13c6c5d1dde2eef4f54bef439a5795"
     }
   }
 }
